@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FairScreen AI | Tenant Screening Notes</title>
+    <meta
+      name="description"
+      content="AI screening notes for landlords, without black-box tenant decisions."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="FairScreen AI home">
+        <span class="brand-mark">FS</span>
+        <span>FairScreen AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#report">Report</a>
+        <a href="#beta">Beta</a>
+      </nav>
+      <a class="header-action" href="#beta">Request Access</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Tenant screening assistant for small landlords</p>
+          <h1>AI screening notes without black-box rental decisions.</h1>
+          <p class="hero-text">
+            Upload application documents and get a clear, consistent screening
+            packet with missing-info checks, criteria matches, and decision notes
+            a human can review.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#beta">Join Private Beta</a>
+            <a class="secondary-button" href="#report">View Sample Report</a>
+          </div>
+          <p class="trust-note">
+            FairScreen AI does not approve or deny applicants. It organizes
+            documents and records the criteria used by the landlord.
+          </p>
+        </div>
+
+        <div class="product-shell" aria-label="FairScreen AI product preview">
+          <div class="app-topbar">
+            <div>
+              <p class="muted-label">Active screening</p>
+              <strong>Maple Street Unit 2B</strong>
+            </div>
+            <span class="status-pill">Needs review</span>
+          </div>
+          <div class="product-grid">
+            <aside class="upload-panel">
+              <div class="panel-heading">
+                <span class="icon-box">+</span>
+                <div>
+                  <strong>Applicant packet</strong>
+                  <p>4 documents uploaded</p>
+                </div>
+              </div>
+              <div class="doc-list">
+                <span>Rental application.pdf</span>
+                <span>Pay stubs April-May.pdf</span>
+                <span>Employer letter.pdf</span>
+                <span>Screening report.pdf</span>
+              </div>
+            </aside>
+            <section class="summary-panel">
+              <div class="summary-header">
+                <div>
+                  <p class="muted-label">AI summary</p>
+                  <h2>Screening snapshot</h2>
+                </div>
+                <span class="score-badge">82% complete</span>
+              </div>
+              <div class="metric-row">
+                <div>
+                  <span>Income ratio</span>
+                  <strong>3.1x rent</strong>
+                </div>
+                <div>
+                  <span>Move-in date</span>
+                  <strong>Jun 20</strong>
+                </div>
+                <div>
+                  <span>Missing info</span>
+                  <strong>1 item</strong>
+                </div>
+              </div>
+              <div class="criteria-list">
+                <div class="criteria pass">
+                  <span></span>
+                  Income meets 3x monthly rent requirement
+                </div>
+                <div class="criteria pass">
+                  <span></span>
+                  Employer letter matches application
+                </div>
+                <div class="criteria review">
+                  <span></span>
+                  Prior landlord reference not included
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section class="workflow" id="workflow">
+        <div class="section-intro">
+          <p class="eyebrow">MVP workflow</p>
+          <h2>Built for the first version you can actually sell.</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span>01</span>
+            <h3>Set criteria</h3>
+            <p>
+              Landlords define income ratio, move-in timing, pet policy, and
+              required documents before reviewing applicants.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Upload documents</h3>
+            <p>
+              Applications, pay stubs, references, and existing screening
+              reports are converted into structured notes.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Review packet</h3>
+            <p>
+              The final packet shows criteria matches, missing information, and
+              human-readable notes for the decision record.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="report-section" id="report">
+        <div class="section-intro">
+          <p class="eyebrow">Sample output</p>
+          <h2>A consistent report for every applicant.</h2>
+        </div>
+        <div class="report-card">
+          <div class="report-header">
+            <div>
+              <p>Applicant</p>
+              <h3>Jordan Lee</h3>
+            </div>
+            <span>Human review required</span>
+          </div>
+          <div class="report-columns">
+            <div>
+              <h4>Criteria matches</h4>
+              <ul>
+                <li>Monthly income exceeds stated requirement.</li>
+                <li>Requested move-in date fits availability.</li>
+                <li>No document conflicts detected in uploaded packet.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Needs follow-up</h4>
+              <ul>
+                <li>Prior landlord reference is missing.</li>
+                <li>Confirm pet policy acknowledgement before final review.</li>
+                <li>Save final decision notes after landlord review.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="audit-row">
+            <span>Criteria version: Maple-2B-2026.06</span>
+            <span>Generated: Jun 2, 2026</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="beta-section" id="beta">
+        <div class="beta-copy">
+          <p class="eyebrow">Private beta</p>
+          <h2>Test FairScreen AI with your next applicant packet.</h2>
+          <p>
+            Early users can try a manual-assisted screening summary before the
+            full SaaS dashboard launches.
+          </p>
+        </div>
+        <form class="beta-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" />
+          </label>
+          <label>
+            Rental units managed
+            <select name="units">
+              <option>1-5 units</option>
+              <option>6-20 units</option>
+              <option>21-100 units</option>
+              <option>100+ units</option>
+            </select>
+          </label>
+          <button type="button">Request Beta Access</button>
+          <p>
+            Beta requests are collected locally in this prototype. Connect this
+            form to Stripe, Airtable, Supabase, or email when ready.
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
