@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FairScreen AI MVP</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="brand" href="../docs/index.html">
+        <span>FS</span>
+        FairScreen AI
+      </a>
+      <nav>
+        <a class="active" href="#">Screening</a>
+        <a href="#">Properties</a>
+        <a href="#">Applicants</a>
+        <a href="#">Reports</a>
+        <a href="#">Settings</a>
+      </nav>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div>
+          <p>Screening workspace</p>
+          <h1>Maple Street Unit 2B</h1>
+        </div>
+        <button type="button">Save Report</button>
+      </header>
+
+      <section class="status-strip">
+        <article>
+          <span>Applicant</span>
+          <strong>Jordan Lee</strong>
+        </article>
+        <article>
+          <span>Monthly rent</span>
+          <strong>$2,400</strong>
+        </article>
+        <article>
+          <span>Packet status</span>
+          <strong>Needs review</strong>
+        </article>
+        <article>
+          <span>Completeness</span>
+          <strong>82%</strong>
+        </article>
+      </section>
+
+      <section class="grid">
+        <div class="panel criteria-panel">
+          <div class="panel-header">
+            <div>
+              <p>Property criteria</p>
+              <h2>Review standards</h2>
+            </div>
+            <span>v2026.06</span>
+          </div>
+
+          <label>
+            Minimum income ratio
+            <input value="3.0x monthly rent" />
+          </label>
+          <label>
+            Minimum credit score
+            <input value="650 or landlord review" />
+          </label>
+          <label>
+            Required documents
+            <textarea>Rental application, pay stubs, ID, prior landlord reference, screening report</textarea>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" checked />
+            Apply the same criteria to every applicant for this property
+          </label>
+        </div>
+
+        <div class="panel upload-panel">
+          <div class="panel-header">
+            <div>
+              <p>Applicant packet</p>
+              <h2>Uploaded documents</h2>
+            </div>
+            <button type="button">Upload</button>
+          </div>
+
+          <div class="dropzone">
+            <strong>Drop applicant files here</strong>
+            <span>PDF, images, or CSV. This prototype uses sample files.</span>
+          </div>
+
+          <ul class="document-list">
+            <li><span class="dot complete"></span>Rental application.pdf</li>
+            <li><span class="dot complete"></span>Pay stubs April-May.pdf</li>
+            <li><span class="dot complete"></span>Employer letter.pdf</li>
+            <li><span class="dot warning"></span>Prior landlord reference missing</li>
+          </ul>
+        </div>
+
+        <div class="panel report-panel">
+          <div class="panel-header">
+            <div>
+              <p>AI screening packet</p>
+              <h2>Human review summary</h2>
+            </div>
+            <span class="pill">Not a final decision</span>
+          </div>
+
+          <div class="summary-card">
+            <h3>Applicant summary</h3>
+            <p>
+              Jordan Lee submitted a complete rental application, recent pay
+              stubs, an employer letter, and an existing screening report. Prior
+              landlord reference is not included in the packet.
+            </p>
+          </div>
+
+          <div class="result-grid">
+            <article>
+              <span class="dot complete"></span>
+              <div>
+                <strong>Income requirement</strong>
+                <p>Estimated monthly income is 3.1x rent.</p>
+              </div>
+            </article>
+            <article>
+              <span class="dot complete"></span>
+              <div>
+                <strong>Move-in timing</strong>
+                <p>Requested move-in date fits current availability.</p>
+              </div>
+            </article>
+            <article>
+              <span class="dot warning"></span>
+              <div>
+                <strong>Missing information</strong>
+                <p>Prior landlord reference should be requested before final review.</p>
+              </div>
+            </article>
+          </div>
+
+          <label>
+            Landlord decision notes
+            <textarea>Reviewed documents against Maple Street Unit 2B criteria. Follow up required for prior landlord reference before final decision.</textarea>
+          </label>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
